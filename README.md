@@ -31,4 +31,6 @@ If you find this project useful, learn something from it, or appreciate the work
 
 Your support helps me continue experimenting, developing new ideas, and sharing practical AI projects with the community. Every contribution, big or small, is genuinely appreciated.
 
-[![Sponsor me](https://img.shields.io/badge/Sponsor-GitHub-pink?logo=github)](https://github.com/sponsors/jahnvisikligar)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/jahnvis07)
+[![Sponsor me](https://img.shields.io/badge/Sponsor-GitHub-pink?logo=github)](https://github.com/sponsors/jahnvisikligar) 
+[![Support via Stripe](https://img.shields.io/badge/Support%20via-Stripe-635BFF?style=plastic&logo=stripe&logoColor=white)](https://buy.stripe.com/cNifZh5Zbb5Tb3zee37kc00)
